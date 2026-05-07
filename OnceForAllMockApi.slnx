@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="OnceForAllMockApi.csproj" />
+  <Project Path="OnceForAllMockApi.IntegrationTests/OnceForAllMockApi.IntegrationTests.csproj" />
+</Solution>

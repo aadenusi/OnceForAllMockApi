@@ -1,0 +1,28 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Compile Remove="OnceForAllMockApi.IntegrationTests\**" />
+    <Content Remove="OnceForAllMockApi.IntegrationTests\**" />
+    <EmbeddedResource Remove="OnceForAllMockApi.IntegrationTests\**" />
+    <None Remove="OnceForAllMockApi.IntegrationTests\**" />
+    <Compile Remove="OnceForAllMockApi.Api\**" />
+    <Content Remove="OnceForAllMockApi.Api\**" />
+    <EmbeddedResource Remove="OnceForAllMockApi.Api\**" />
+    <None Remove="OnceForAllMockApi.Api\**" />
+    <Compile Remove="OnceForAllMockApi.Tests\**" />
+    <Content Remove="OnceForAllMockApi.Tests\**" />
+    <EmbeddedResource Remove="OnceForAllMockApi.Tests\**" />
+    <None Remove="OnceForAllMockApi.Tests\**" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Swashbuckle.AspNetCore" Version="7.2.0" />
+  </ItemGroup>
+
+</Project>
